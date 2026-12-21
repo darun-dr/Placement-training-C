@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main() {
     int a[]={9,6,3,2,5,7,1,8,0};
-    int target = 10;
+    int target = 6;
     for(int i=0;i<sizeof(a)/sizeof(a[0]);i++)
     {
         if(target == a[i])
