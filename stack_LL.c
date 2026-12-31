@@ -40,6 +40,7 @@ void print()
      temp = temp->next; 
     }
     printf("\n");
+    free(temp);
 }
 int main() {
     insertatend(10);
